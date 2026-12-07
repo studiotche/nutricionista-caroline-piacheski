@@ -33,7 +33,7 @@ Em `public/assets/images/`:
 | Prévia de link (Open Graph) | `og-caroline-piacheski.webp` | 1200×630 | Hero + logo |
 | Sobre a profissional | `sobre-caroline-piacheski.webp` | 920×1200 | Foto do limão (Google) |
 | Atendimento online | `atendimento-online-caroline-piacheski.webp` | 1160×760 | Google |
-| Estudo (no lugar do atendimento) | `estudo-caroline-piacheski.webp` | 1160×760 | Foto dela com o livro TACO, recorte do rosto ao livro (Instagram) |
+| Ela de jaleco no notebook (no lugar do atendimento) | `estudo-caroline-piacheski.webp` | 1160×760 | Enviada pelo estúdio |
 | Favicon | `favicon-caroline-piacheski.webp` | 256×256 | Monograma do logo |
 
 ## Pendências antes da publicação definitiva
