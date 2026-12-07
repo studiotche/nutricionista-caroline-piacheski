@@ -29,7 +29,7 @@ Em `public/assets/images/`:
 
 | Imagem | Arquivo | Tamanho | Origem |
 | --- | --- | --- | --- |
-| Fundo do hero (desktop e celular) | `hero-caroline-piacheski.webp` · `hero-mobile-caroline-piacheski.webp` | 1920×1000 (lado esquerdo clareado para o texto) · 800×850 | Foto dela com o livro TACO (Instagram) |
+| Fundo do hero (desktop e celular) | `hero-caroline-piacheski.webp` · `hero-mobile-caroline-piacheski.webp` | 1920×1000 · 800×850 (recorte centrado nela) | Foto dela com o livro TACO, enviada pelo estúdio |
 | Prévia de link (Open Graph) | `og-caroline-piacheski.webp` | 1200×630 | Hero + logo |
 | Sobre a profissional | `sobre-caroline-piacheski.webp` | 920×1200 | Foto do limão (Google) |
 | Atendimento online | `atendimento-online-caroline-piacheski.webp` | 1160×760 | Google |
