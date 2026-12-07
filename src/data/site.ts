@@ -99,7 +99,7 @@ export const site = {
     about: "Nutricionista Caroline Piacheski, de blazer branco e vestido preto, segurando uma fatia de limão em frente ao rosto",
     consultorio:
       "Consulta online com a nutricionista Caroline Piacheski: notebook com a videochamada e a apresentação sobre suplementos",
-    atendimento: "Nutricionista Caroline Piacheski lendo o livro da tabela TACO, de blazer branco e blusa lilás",
+    atendimento: "Nutricionista Caroline Piacheski, de blazer branco e blusa lilás, com o livro da tabela TACO, olhando pela janela",
   },
   assets: {
     logo: "/assets/images/logo-nutricionista-caroline-piacheski.svg",
